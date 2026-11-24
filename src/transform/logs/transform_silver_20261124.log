@@ -1,0 +1,5 @@
+2026-11-24 11:37:36,850 [INFO] ==================================================
+2026-11-24 11:37:36,864 [INFO] KHỞI CHẠY PIPELINE TRANSFORMATION TẦNG SILVER (TUẦN 4)
+2026-11-24 11:37:37,090 [INFO] ==================================================
+2026-11-24 11:37:38,615 [INFO] ==> [Silver] Bắt đầu xử lý bảng orders...
+2026-11-24 11:37:43,084 [INFO] [DQ Flag] Phát hiện 16 đơn hàng 'delivered' thiếu lịch sử vận chuyển (is_tracking_anomaly = 1).
