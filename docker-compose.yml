@@ -1,5 +1,3 @@
-version: '3.8'
-
 x-airflow-common: &airflow-common
   image: apache/airflow:2.8.1-python3.10
   environment:
@@ -11,7 +9,9 @@ x-airflow-common: &airflow-common
   volumes:
     - ./dags:/opt/airflow/dags
     - ./logs:/opt/airflow/logs
+    - ./plugins:/opt/airflow/plugins
     - ./src:/opt/airflow/src
+    - ./sql:/opt/airflow/sql
     - ./data:/opt/airflow/data
   user: "${AIRFLOW_UID}:0"
   depends_on:
@@ -21,7 +21,7 @@ x-airflow-common: &airflow-common
     - de_network
 
 services:
-  # 1. Metadata DB riêng của Airflow (Giữ Postgres nhẹ để lưu trạng thái Airflow)
+  # 1. Metadata DB riêng của Airflow
   postgres-airflow:
     image: postgres:15-alpine
     container_name: postgres-airflow
@@ -44,7 +44,7 @@ services:
     container_name: sqlserver-dw
     environment:
       - ACCEPT_EULA=Y
-      - MSSQL_SA_PASSWORD=YourStrong@Passw0rd # Mật khẩu sa (phải có chữ hoa, thường, số, ký tự đặc biệt)
+      - MSSQL_SA_PASSWORD=YourStrong@Passw0rd
     ports:
       - "1433:1433"
     volumes:
@@ -91,6 +91,21 @@ services:
       airflow-init:
         condition: service_completed_successfully
     restart: always
+
+  # 6. Message Queue cho Streaming
+  redis-stream:
+    image: redis:7-alpine
+    container_name: redis-stream
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    networks:
+      - de_network
 
 volumes:
   airflow_db_data:

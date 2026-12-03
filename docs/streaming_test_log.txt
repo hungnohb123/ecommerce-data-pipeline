@@ -1,0 +1,205 @@
+2026-12-03 15:58:06 [CONSUMER] INFO - Kết nối thành công tới Redis (localhost:6379)
+2026-12-03 15:58:06 [CONSUMER] INFO - Đã khởi tạo Consumer Group 'order_monitor_group' trên stream 'olist_order_events'
+2026-12-03 15:58:06 [CONSUMER] INFO - Đang lắng nghe sự kiện đơn hàng theo thời gian thực (Nhấn Ctrl+C để dừng)...
+2026-12-03 16:09:46 [CONSUMER] INFO - Kết nối thành công tới Redis (localhost:6379)
+2026-12-03 16:09:46 [CONSUMER] INFO - Đã khởi tạo Consumer Group 'order_monitor_group' trên stream 'olist_order_events'
+2026-12-03 16:09:46 [CONSUMER] INFO - Đang lắng nghe sự kiện đơn hàng theo thời gian thực (Nhấn Ctrl+C để dừng)...
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 76c6e86628... tiếp nhận lúc 2017-01-23 18:29:09 | Tổng đơn khung giờ [2017-01-23 18:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 76c6e86628... đã duyệt lúc 2017-01-25 02:50:47 | Hạn chót giao bưu cục: 2017-01-27 18:29:09
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 76c6e86628... bàn giao đúng hạn lúc 2017-01-26 14:16:31
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn a685d016c8... tiếp nhận lúc 2017-03-13 18:14:36 | Tổng đơn khung giờ [2017-03-13 18:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn a685d016c8... đã duyệt lúc 2017-03-13 18:14:36 | Hạn chót giao bưu cục: 2017-03-17 18:14:36
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn a685d016c8... bàn giao vận chuyển lúc 2017-03-22 14:03:09 (Quá hạn chót 2017-03-17 18:14:36 tới 115.8 giờ!)
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 6514b8ad80... tiếp nhận lúc 2017-05-16 13:10:30 | Tổng đơn khung giờ [2017-05-16 13:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 6514b8ad80... đã duyệt lúc 2017-05-16 13:22:11 | Hạn chót giao bưu cục: 2017-05-22 13:22:11
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn e6ce16cb79... tiếp nhận lúc 2017-05-16 19:41:10 | Tổng đơn khung giờ [2017-05-16 19:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn e6ce16cb79... đã duyệt lúc 2017-05-16 19:50:18 | Hạn chót giao bưu cục: 2017-05-22 19:50:18
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn e6ce16cb79... bàn giao đúng hạn lúc 2017-05-18 11:40:40
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 6514b8ad80... bàn giao đúng hạn lúc 2017-05-22 10:07:46
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn a4591c265e... tiếp nhận lúc 2017-07-09 21:57:05 | Tổng đơn khung giờ [2017-07-09 21:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn a4591c265e... đã duyệt lúc 2017-07-09 22:10:13 | Hạn chót giao bưu cục: 2017-07-13 22:10:13
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn a4591c265e... bàn giao đúng hạn lúc 2017-07-11 14:58:04
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 34513ce0c4... tiếp nhận lúc 2017-07-13 19:58:11 | Tổng đơn khung giờ [2017-07-13 19:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 34513ce0c4... đã duyệt lúc 2017-07-13 20:10:08 | Hạn chót giao bưu cục: 2017-07-19 20:10:08
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 34513ce0c4... bàn giao đúng hạn lúc 2017-07-14 18:43:29
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn e69bfb5eb8... tiếp nhận lúc 2017-07-29 11:55:02 | Tổng đơn khung giờ [2017-07-29 11:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn e69bfb5eb8... đã duyệt lúc 2017-07-29 12:05:32 | Hạn chót giao bưu cục: 2017-08-11 12:05:32
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn f70a0aff17... tiếp nhận lúc 2017-08-10 11:58:33 | Tổng đơn khung giờ [2017-08-10 11:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn e69bfb5eb8... bàn giao đúng hạn lúc 2017-08-10 19:45:24
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn f70a0aff17... đã duyệt lúc 2017-08-12 02:45:24 | Hạn chót giao bưu cục: 2017-08-17 02:45:24
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn f70a0aff17... bàn giao vận chuyển lúc 2017-08-17 15:35:07 (Quá hạn chót 2017-08-17 02:45:24 tới 12.8 giờ!)
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 203096f03d... tiếp nhận lúc 2017-09-18 14:31:30 | Tổng đơn khung giờ [2017-09-18 14:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 203096f03d... đã duyệt lúc 2017-09-19 04:04:09 | Hạn chót giao bưu cục: 2017-09-25 04:04:09
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn e481f51cbd... tiếp nhận lúc 2017-10-02 10:56:33 | Tổng đơn khung giờ [2017-10-02 10:00]: 1
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn 203096f03d... đang kẹt tại kho! Hạn chót: 2017-09-25 04:04:09 | Mốc sự kiện hiện tại: 2017-10-02 10:56:33 (Trễ 174.9 giờ)
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn e481f51cbd... đã duyệt lúc 2017-10-02 11:07:15 | Hạn chót giao bưu cục: 2017-10-06 11:07:15
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn e481f51cbd... bàn giao đúng hạn lúc 2017-10-04 19:55:00
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 203096f03d... bàn giao vận chuyển lúc 2017-10-06 17:50:03 (Quá hạn chót 2017-09-25 04:04:09 tới 277.8 giờ!)
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn e4de6d53ec... tiếp nhận lúc 2017-10-16 14:56:50 | Tổng đơn khung giờ [2017-10-16 14:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn e4de6d53ec... đã duyệt lúc 2017-10-17 03:49:34 | Hạn chót giao bưu cục: 2017-10-27 03:49:34
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 83018ec114... tiếp nhận lúc 2017-10-26 15:54:26 | Tổng đơn khung giờ [2017-10-26 15:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 83018ec114... đã duyệt lúc 2017-10-26 16:08:14 | Hạn chót giao bưu cục: 2017-11-01 16:07:35
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 83018ec114... bàn giao đúng hạn lúc 2017-10-26 21:46:53
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn e4de6d53ec... bàn giao vận chuyển lúc 2017-10-27 22:14:21 (Quá hạn chót 2017-10-27 03:49:34 tới 18.4 giờ!)
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 949d5b44db... tiếp nhận lúc 2017-11-18 19:28:06 | Tổng đơn khung giờ [2017-11-18 19:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 949d5b44db... đã duyệt lúc 2017-11-18 19:45:59 | Hạn chót giao bưu cục: 2017-11-23 19:45:59
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 85ce859fd6... tiếp nhận lúc 2017-11-21 00:03:41 | Tổng đơn khung giờ [2017-11-21 00:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 85ce859fd6... đã duyệt lúc 2017-11-21 00:14:22 | Hạn chót giao bưu cục: 2017-11-29 00:14:22
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 949d5b44db... bàn giao đúng hạn lúc 2017-11-22 13:39:59
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 85ce859fd6... bàn giao đúng hạn lúc 2017-11-23 21:32:26
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 6ea2f835b4... tiếp nhận lúc 2017-11-24 21:27:48 | Tổng đơn khung giờ [2017-11-24 21:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 6ea2f835b4... đã duyệt lúc 2017-11-25 00:21:09 | Hạn chót giao bưu cục: 2017-11-30 00:21:09
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 9d531c565e... tiếp nhận lúc 2017-11-28 21:00:44 | Tổng đơn khung giờ [2017-11-28 21:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 9d531c565e... đã duyệt lúc 2017-12-01 09:31:15 | Hạn chót giao bưu cục: 2017-12-06 20:57:24
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn 6ea2f835b4... đang kẹt tại kho! Hạn chót: 2017-11-30 00:21:09 | Mốc sự kiện hiện tại: 2017-12-01 09:31:15 (Trễ 33.2 giờ)
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 6ea2f835b4... bàn giao vận chuyển lúc 2017-12-13 21:14:05 (Quá hạn chót 2017-11-30 00:21:09 tới 332.9 giờ!)
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn 9d531c565e... đang kẹt tại kho! Hạn chót: 2017-12-06 20:57:24 | Mốc sự kiện hiện tại: 2017-12-13 21:14:05 (Trễ 168.3 giờ)
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 9d531c565e... bàn giao vận chuyển lúc 2017-12-14 20:37:43 (Quá hạn chót 2017-12-06 20:57:24 tới 191.7 giờ!)
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 116f0b0934... tiếp nhận lúc 2017-12-26 23:41:31 | Tổng đơn khung giờ [2017-12-26 23:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 116f0b0934... đã duyệt lúc 2017-12-26 23:50:22 | Hạn chót giao bưu cục: 2018-01-02 23:50:22
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 116f0b0934... bàn giao đúng hạn lúc 2017-12-28 18:33:05
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 403b97836b... tiếp nhận lúc 2018-01-02 19:00:43 | Tổng đơn khung giờ [2018-01-02 19:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 403b97836b... đã duyệt lúc 2018-01-02 19:09:04 | Hạn chót giao bưu cục: 2018-01-12 19:09:04
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 403b97836b... bàn giao đúng hạn lúc 2018-01-03 18:19:09
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn bfe42c22ec... tiếp nhận lúc 2018-01-27 22:04:34 | Tổng đơn khung giờ [2018-01-27 22:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn bfe42c22ec... đã duyệt lúc 2018-01-27 22:16:18 | Hạn chót giao bưu cục: 2018-01-31 22:16:18
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn bfe42c22ec... bàn giao vận chuyển lúc 2018-02-03 03:56:00 (Quá hạn chót 2018-01-31 22:16:18 tới 53.7 giờ!)
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn ad21c59c08... tiếp nhận lúc 2018-02-13 21:18:39 | Tổng đơn khung giờ [2018-02-13 21:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn ad21c59c08... đã duyệt lúc 2018-02-13 22:20:29 | Hạn chót giao bưu cục: 2018-02-19 20:31:37
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn ad21c59c08... bàn giao đúng hạn lúc 2018-02-14 19:46:34
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 432aaf21d8... tiếp nhận lúc 2018-03-01 14:14:28 | Tổng đơn khung giờ [2018-03-01 14:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 432aaf21d8... đã duyệt lúc 2018-03-01 15:10:47 | Hạn chót giao bưu cục: 2018-03-07 15:10:47
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 432aaf21d8... bàn giao đúng hạn lúc 2018-03-02 21:09:20
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn f848643eec... tiếp nhận lúc 2018-03-15 08:52:40 | Tổng đơn khung giờ [2018-03-15 08:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn f848643eec... đã duyệt lúc 2018-03-15 09:09:31 | Hạn chót giao bưu cục: 2018-03-23 09:09:31
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn f848643eec... bàn giao đúng hạn lúc 2018-03-15 19:52:48
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 91b2a010e1... tiếp nhận lúc 2018-05-02 11:45:38 | Tổng đơn khung giờ [2018-05-02 11:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 91b2a010e1... đã duyệt lúc 2018-05-03 12:55:01 | Hạn chót giao bưu cục: 2018-05-09 12:55:01
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 91b2a010e1... bàn giao vận chuyển lúc 2018-05-10 16:16:00 (Quá hạn chót 2018-05-09 12:55:01 tới 27.3 giờ!)
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn b2f3763408... tiếp nhận lúc 2018-05-30 22:33:08 | Tổng đơn khung giờ [2018-05-30 22:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn b2f3763408... đã duyệt lúc 2018-05-30 22:55:45 | Hạn chót giao bưu cục: 2018-06-07 22:55:45
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 82566a660a... tiếp nhận lúc 2018-06-07 10:06:19 | Tổng đơn khung giờ [2018-06-07 10:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn dcb36b511f... tiếp nhận lúc 2018-06-07 19:03:12 | Tổng đơn khung giờ [2018-06-07 19:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 82566a660a... đã duyệt lúc 2018-06-09 03:13:12 | Hạn chót giao bưu cục: 2018-06-18 03:13:12
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn b2f3763408... đang kẹt tại kho! Hạn chót: 2018-06-07 22:55:45 | Mốc sự kiện hiện tại: 2018-06-09 03:13:12 (Trễ 28.3 giờ)
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 82566a660a... bàn giao đúng hạn lúc 2018-06-11 13:29:00
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn b2f3763408... bàn giao vận chuyển lúc 2018-06-11 14:44:00 (Quá hạn chót 2018-06-07 22:55:45 tới 87.8 giờ!)
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn dcb36b511f... bàn giao đúng hạn lúc 2018-06-11 14:54:00
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn dcb36b511f... đã duyệt lúc 2018-06-12 23:31:02 | Hạn chót giao bưu cục: 2018-06-18 18:59:02
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 89165e6d4c... tiếp nhận lúc 2018-07-18 13:39:54 | Tổng đơn khung giờ [2018-07-18 13:00]: 1
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn dcb36b511f... đang kẹt tại kho! Hạn chót: 2018-06-18 18:59:02 | Mốc sự kiện hiện tại: 2018-07-18 13:39:54 (Trễ 714.7 giờ)
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 89165e6d4c... đã duyệt lúc 2018-07-18 13:50:14 | Hạn chót giao bưu cục: 2018-07-24 13:50:14
+2026-12-03 16:09:46 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 89165e6d4c... bàn giao vận chuyển lúc 2018-07-24 14:14:00 (Quá hạn chót 2018-07-24 13:50:14 tới 0.4 giờ!)
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 53cdb2fc8b... tiếp nhận lúc 2018-07-24 20:41:37 | Tổng đơn khung giờ [2018-07-24 20:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 5ff96c15d0... tiếp nhận lúc 2018-07-25 17:44:10 | Tổng đơn khung giờ [2018-07-25 17:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 5ff96c15d0... đã duyệt lúc 2018-07-25 17:55:14 | Hạn chót giao bưu cục: 2018-07-27 17:55:14
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 53cdb2fc8b... đã duyệt lúc 2018-07-26 03:24:27 | Hạn chót giao bưu cục: 2018-07-30 03:24:27
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 5ff96c15d0... bàn giao đúng hạn lúc 2018-07-26 13:16:00
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 53cdb2fc8b... bàn giao đúng hạn lúc 2018-07-26 14:31:00
+2026-12-03 16:09:46 [CONSUMER] INFO - [NEW ORDER] Đơn 47770eb910... tiếp nhận lúc 2018-08-08 08:38:49 | Tổng đơn khung giờ [2018-08-08 08:00]: 1
+2026-12-03 16:09:46 [CONSUMER] INFO - [PACKING START] Đơn 47770eb910... đã duyệt lúc 2018-08-08 08:55:23 | Hạn chót giao bưu cục: 2018-08-13 08:55:23
+2026-12-03 16:09:46 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 47770eb910... bàn giao đúng hạn lúc 2018-08-08 13:50:00
+2026-12-03 16:18:17 [CONSUMER] INFO - Kết nối thành công tới Redis (localhost:6379)
+2026-12-03 16:18:17 [CONSUMER] INFO - Đang lắng nghe sự kiện đơn hàng theo thời gian thực (Nhấn Ctrl+C để dừng)...
+2026-12-03 16:20:06 [CONSUMER] INFO - Kết nối thành công tới Redis (localhost:6379)
+2026-12-03 16:20:06 [CONSUMER] INFO - Đã khởi tạo Consumer Group 'order_monitor_group' trên stream 'olist_order_events'
+2026-12-03 16:20:06 [CONSUMER] INFO - Đang lắng nghe sự kiện đơn hàng theo thời gian thực (Nhấn Ctrl+C để dừng)...
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 76c6e86628... tiếp nhận lúc 2017-01-23 18:29:09 | Tổng đơn khung giờ [2017-01-23 18:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 76c6e86628... đã duyệt lúc 2017-01-25 02:50:47 | Hạn chót giao bưu cục: 2017-01-27 18:29:09
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 76c6e86628... bàn giao đúng hạn lúc 2017-01-26 14:16:31
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn a685d016c8... tiếp nhận lúc 2017-03-13 18:14:36 | Tổng đơn khung giờ [2017-03-13 18:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn a685d016c8... đã duyệt lúc 2017-03-13 18:14:36 | Hạn chót giao bưu cục: 2017-03-17 18:14:36
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn a685d016c8... bàn giao vận chuyển lúc 2017-03-22 14:03:09 (Quá hạn chót 2017-03-17 18:14:36 tới 115.8 giờ!)
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 6514b8ad80... tiếp nhận lúc 2017-05-16 13:10:30 | Tổng đơn khung giờ [2017-05-16 13:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 6514b8ad80... đã duyệt lúc 2017-05-16 13:22:11 | Hạn chót giao bưu cục: 2017-05-22 13:22:11
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn e6ce16cb79... tiếp nhận lúc 2017-05-16 19:41:10 | Tổng đơn khung giờ [2017-05-16 19:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn e6ce16cb79... đã duyệt lúc 2017-05-16 19:50:18 | Hạn chót giao bưu cục: 2017-05-22 19:50:18
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn e6ce16cb79... bàn giao đúng hạn lúc 2017-05-18 11:40:40
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 6514b8ad80... bàn giao đúng hạn lúc 2017-05-22 10:07:46
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn a4591c265e... tiếp nhận lúc 2017-07-09 21:57:05 | Tổng đơn khung giờ [2017-07-09 21:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn a4591c265e... đã duyệt lúc 2017-07-09 22:10:13 | Hạn chót giao bưu cục: 2017-07-13 22:10:13
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn a4591c265e... bàn giao đúng hạn lúc 2017-07-11 14:58:04
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 34513ce0c4... tiếp nhận lúc 2017-07-13 19:58:11 | Tổng đơn khung giờ [2017-07-13 19:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 34513ce0c4... đã duyệt lúc 2017-07-13 20:10:08 | Hạn chót giao bưu cục: 2017-07-19 20:10:08
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 34513ce0c4... bàn giao đúng hạn lúc 2017-07-14 18:43:29
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn e69bfb5eb8... tiếp nhận lúc 2017-07-29 11:55:02 | Tổng đơn khung giờ [2017-07-29 11:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn e69bfb5eb8... đã duyệt lúc 2017-07-29 12:05:32 | Hạn chót giao bưu cục: 2017-08-11 12:05:32
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn f70a0aff17... tiếp nhận lúc 2017-08-10 11:58:33 | Tổng đơn khung giờ [2017-08-10 11:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn e69bfb5eb8... bàn giao đúng hạn lúc 2017-08-10 19:45:24
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn f70a0aff17... đã duyệt lúc 2017-08-12 02:45:24 | Hạn chót giao bưu cục: 2017-08-17 02:45:24
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn f70a0aff17... bàn giao vận chuyển lúc 2017-08-17 15:35:07 (Quá hạn chót 2017-08-17 02:45:24 tới 12.8 giờ!)
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 203096f03d... tiếp nhận lúc 2017-09-18 14:31:30 | Tổng đơn khung giờ [2017-09-18 14:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 203096f03d... đã duyệt lúc 2017-09-19 04:04:09 | Hạn chót giao bưu cục: 2017-09-25 04:04:09
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn e481f51cbd... tiếp nhận lúc 2017-10-02 10:56:33 | Tổng đơn khung giờ [2017-10-02 10:00]: 1
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn 203096f03d... đang kẹt tại kho! Hạn chót: 2017-09-25 04:04:09 | Mốc sự kiện hiện tại: 2017-10-02 10:56:33 (Trễ 174.9 giờ)
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn e481f51cbd... đã duyệt lúc 2017-10-02 11:07:15 | Hạn chót giao bưu cục: 2017-10-06 11:07:15
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn e481f51cbd... bàn giao đúng hạn lúc 2017-10-04 19:55:00
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 203096f03d... bàn giao vận chuyển lúc 2017-10-06 17:50:03 (Quá hạn chót 2017-09-25 04:04:09 tới 277.8 giờ!)
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn e4de6d53ec... tiếp nhận lúc 2017-10-16 14:56:50 | Tổng đơn khung giờ [2017-10-16 14:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn e4de6d53ec... đã duyệt lúc 2017-10-17 03:49:34 | Hạn chót giao bưu cục: 2017-10-27 03:49:34
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 83018ec114... tiếp nhận lúc 2017-10-26 15:54:26 | Tổng đơn khung giờ [2017-10-26 15:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 83018ec114... đã duyệt lúc 2017-10-26 16:08:14 | Hạn chót giao bưu cục: 2017-11-01 16:07:35
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 83018ec114... bàn giao đúng hạn lúc 2017-10-26 21:46:53
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn e4de6d53ec... bàn giao vận chuyển lúc 2017-10-27 22:14:21 (Quá hạn chót 2017-10-27 03:49:34 tới 18.4 giờ!)
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 949d5b44db... tiếp nhận lúc 2017-11-18 19:28:06 | Tổng đơn khung giờ [2017-11-18 19:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 949d5b44db... đã duyệt lúc 2017-11-18 19:45:59 | Hạn chót giao bưu cục: 2017-11-23 19:45:59
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 85ce859fd6... tiếp nhận lúc 2017-11-21 00:03:41 | Tổng đơn khung giờ [2017-11-21 00:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 85ce859fd6... đã duyệt lúc 2017-11-21 00:14:22 | Hạn chót giao bưu cục: 2017-11-29 00:14:22
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 949d5b44db... bàn giao đúng hạn lúc 2017-11-22 13:39:59
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 85ce859fd6... bàn giao đúng hạn lúc 2017-11-23 21:32:26
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 6ea2f835b4... tiếp nhận lúc 2017-11-24 21:27:48 | Tổng đơn khung giờ [2017-11-24 21:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 6ea2f835b4... đã duyệt lúc 2017-11-25 00:21:09 | Hạn chót giao bưu cục: 2017-11-30 00:21:09
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 9d531c565e... tiếp nhận lúc 2017-11-28 21:00:44 | Tổng đơn khung giờ [2017-11-28 21:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 9d531c565e... đã duyệt lúc 2017-12-01 09:31:15 | Hạn chót giao bưu cục: 2017-12-06 20:57:24
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn 6ea2f835b4... đang kẹt tại kho! Hạn chót: 2017-11-30 00:21:09 | Mốc sự kiện hiện tại: 2017-12-01 09:31:15 (Trễ 33.2 giờ)
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 6ea2f835b4... bàn giao vận chuyển lúc 2017-12-13 21:14:05 (Quá hạn chót 2017-11-30 00:21:09 tới 332.9 giờ!)
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn 9d531c565e... đang kẹt tại kho! Hạn chót: 2017-12-06 20:57:24 | Mốc sự kiện hiện tại: 2017-12-13 21:14:05 (Trễ 168.3 giờ)
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 9d531c565e... bàn giao vận chuyển lúc 2017-12-14 20:37:43 (Quá hạn chót 2017-12-06 20:57:24 tới 191.7 giờ!)
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 116f0b0934... tiếp nhận lúc 2017-12-26 23:41:31 | Tổng đơn khung giờ [2017-12-26 23:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 116f0b0934... đã duyệt lúc 2017-12-26 23:50:22 | Hạn chót giao bưu cục: 2018-01-02 23:50:22
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 116f0b0934... bàn giao đúng hạn lúc 2017-12-28 18:33:05
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 403b97836b... tiếp nhận lúc 2018-01-02 19:00:43 | Tổng đơn khung giờ [2018-01-02 19:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 403b97836b... đã duyệt lúc 2018-01-02 19:09:04 | Hạn chót giao bưu cục: 2018-01-12 19:09:04
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 403b97836b... bàn giao đúng hạn lúc 2018-01-03 18:19:09
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn bfe42c22ec... tiếp nhận lúc 2018-01-27 22:04:34 | Tổng đơn khung giờ [2018-01-27 22:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn bfe42c22ec... đã duyệt lúc 2018-01-27 22:16:18 | Hạn chót giao bưu cục: 2018-01-31 22:16:18
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn bfe42c22ec... bàn giao vận chuyển lúc 2018-02-03 03:56:00 (Quá hạn chót 2018-01-31 22:16:18 tới 53.7 giờ!)
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn ad21c59c08... tiếp nhận lúc 2018-02-13 21:18:39 | Tổng đơn khung giờ [2018-02-13 21:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn ad21c59c08... đã duyệt lúc 2018-02-13 22:20:29 | Hạn chót giao bưu cục: 2018-02-19 20:31:37
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn ad21c59c08... bàn giao đúng hạn lúc 2018-02-14 19:46:34
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 432aaf21d8... tiếp nhận lúc 2018-03-01 14:14:28 | Tổng đơn khung giờ [2018-03-01 14:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 432aaf21d8... đã duyệt lúc 2018-03-01 15:10:47 | Hạn chót giao bưu cục: 2018-03-07 15:10:47
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 432aaf21d8... bàn giao đúng hạn lúc 2018-03-02 21:09:20
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn f848643eec... tiếp nhận lúc 2018-03-15 08:52:40 | Tổng đơn khung giờ [2018-03-15 08:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn f848643eec... đã duyệt lúc 2018-03-15 09:09:31 | Hạn chót giao bưu cục: 2018-03-23 09:09:31
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn f848643eec... bàn giao đúng hạn lúc 2018-03-15 19:52:48
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 91b2a010e1... tiếp nhận lúc 2018-05-02 11:45:38 | Tổng đơn khung giờ [2018-05-02 11:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 91b2a010e1... đã duyệt lúc 2018-05-03 12:55:01 | Hạn chót giao bưu cục: 2018-05-09 12:55:01
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 91b2a010e1... bàn giao vận chuyển lúc 2018-05-10 16:16:00 (Quá hạn chót 2018-05-09 12:55:01 tới 27.3 giờ!)
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn b2f3763408... tiếp nhận lúc 2018-05-30 22:33:08 | Tổng đơn khung giờ [2018-05-30 22:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn b2f3763408... đã duyệt lúc 2018-05-30 22:55:45 | Hạn chót giao bưu cục: 2018-06-07 22:55:45
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 82566a660a... tiếp nhận lúc 2018-06-07 10:06:19 | Tổng đơn khung giờ [2018-06-07 10:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn dcb36b511f... tiếp nhận lúc 2018-06-07 19:03:12 | Tổng đơn khung giờ [2018-06-07 19:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 82566a660a... đã duyệt lúc 2018-06-09 03:13:12 | Hạn chót giao bưu cục: 2018-06-18 03:13:12
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn b2f3763408... đang kẹt tại kho! Hạn chót: 2018-06-07 22:55:45 | Mốc sự kiện hiện tại: 2018-06-09 03:13:12 (Trễ 28.3 giờ)
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 82566a660a... bàn giao đúng hạn lúc 2018-06-11 13:29:00
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn b2f3763408... bàn giao vận chuyển lúc 2018-06-11 14:44:00 (Quá hạn chót 2018-06-07 22:55:45 tới 87.8 giờ!)
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn dcb36b511f... bàn giao đúng hạn lúc 2018-06-11 14:54:00
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn dcb36b511f... đã duyệt lúc 2018-06-12 23:31:02 | Hạn chót giao bưu cục: 2018-06-18 18:59:02
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 89165e6d4c... tiếp nhận lúc 2018-07-18 13:39:54 | Tổng đơn khung giờ [2018-07-18 13:00]: 1
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA ALERT - STUCK IN PACKING] Đơn dcb36b511f... đang kẹt tại kho! Hạn chót: 2018-06-18 18:59:02 | Mốc sự kiện hiện tại: 2018-07-18 13:39:54 (Trễ 714.7 giờ)
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 89165e6d4c... đã duyệt lúc 2018-07-18 13:50:14 | Hạn chót giao bưu cục: 2018-07-24 13:50:14
+2026-12-03 16:20:06 [CONSUMER] WARNING - [SLA BREACH - SHIPPED LATE] Đơn 89165e6d4c... bàn giao vận chuyển lúc 2018-07-24 14:14:00 (Quá hạn chót 2018-07-24 13:50:14 tới 0.4 giờ!)
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 53cdb2fc8b... tiếp nhận lúc 2018-07-24 20:41:37 | Tổng đơn khung giờ [2018-07-24 20:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 5ff96c15d0... tiếp nhận lúc 2018-07-25 17:44:10 | Tổng đơn khung giờ [2018-07-25 17:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 5ff96c15d0... đã duyệt lúc 2018-07-25 17:55:14 | Hạn chót giao bưu cục: 2018-07-27 17:55:14
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 53cdb2fc8b... đã duyệt lúc 2018-07-26 03:24:27 | Hạn chót giao bưu cục: 2018-07-30 03:24:27
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 5ff96c15d0... bàn giao đúng hạn lúc 2018-07-26 13:16:00
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 53cdb2fc8b... bàn giao đúng hạn lúc 2018-07-26 14:31:00
+2026-12-03 16:20:06 [CONSUMER] INFO - [NEW ORDER] Đơn 47770eb910... tiếp nhận lúc 2018-08-08 08:38:49 | Tổng đơn khung giờ [2018-08-08 08:00]: 1
+2026-12-03 16:20:06 [CONSUMER] INFO - [PACKING START] Đơn 47770eb910... đã duyệt lúc 2018-08-08 08:55:23 | Hạn chót giao bưu cục: 2018-08-13 08:55:23
+2026-12-03 16:20:06 [CONSUMER] INFO - [SHIPPED ON-TIME] Đơn 47770eb910... bàn giao đúng hạn lúc 2018-08-08 13:50:00
+2026-12-03 16:21:25 [CONSUMER] INFO - === TỔNG KẾT PHIÊN GIÁM SÁT STREAMING ===
+2026-12-03 16:21:25 [CONSUMER] INFO - Tổng sự kiện đã xử lý: 90
+2026-12-03 16:21:25 [CONSUMER] INFO - Tổng số khung giờ ghi nhận đơn mới: 30
+2026-12-03 16:21:25 [CONSUMER] INFO - Tổng số đơn phát hiện kẹt/trễ hạn đóng gói (SLA Breach): 11
