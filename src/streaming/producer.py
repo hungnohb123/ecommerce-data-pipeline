@@ -99,8 +99,8 @@ def run_producer(delay_sec: float = 0.2):
     r.ping()
     logger.info(f"Kết nối thành công tới Redis Streams ({REDIS_HOST}:{REDIS_PORT})")
 
-    # Xóa stream cũ nếu chạy lại để log kiểm thử sạch sẽ
-    r.delete(STREAM_KEY)
+    # Không xóa STREAM_KEY ở Producer để tránh làm mất Consumer Group của Consumer đang lắng nghe
+    # (Consumer sẽ tự reset stream khi khởi động)
 
     events = build_event_timeline(
         orders_path="data/raw/olist_orders_dataset.csv",
@@ -121,4 +121,4 @@ def run_producer(delay_sec: float = 0.2):
 
 
 if __name__ == "__main__":
-    run_producer(delay_sec=0.2)
+    run_producer(delay_sec=0.6)

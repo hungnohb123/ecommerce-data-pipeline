@@ -4,6 +4,11 @@ import logging
 from datetime import datetime
 from collections import defaultdict
 import redis
+from sqlalchemy import text
+
+# Đảm bảo import được module từ thư mục gốc Project
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
+from src.utils.db_connector import get_sql_server_engine
 
 # Tạo thư mục logs nếu chưa có để lưu minh chứng chạy kiểm thử
 os.makedirs("logs", exist_ok=True)
@@ -32,12 +37,38 @@ def parse_ts(ts_str: str) -> datetime:
     return datetime.strptime(ts_str[:19], "%Y-%m-%d %H:%M:%S")
 
 
+def ensure_realtime_table(engine):
+    """Tái tạo bảng gold.realtime_order_events chuẩn cấu trúc cột cho Power BI DirectQuery."""
+    ddl_sql = """
+    DROP TABLE IF EXISTS gold.realtime_order_events;
+    CREATE TABLE gold.realtime_order_events (
+        event_id INT IDENTITY(1,1) PRIMARY KEY,
+        order_id VARCHAR(32) NOT NULL,
+        customer_id VARCHAR(32) NOT NULL,
+        event_type VARCHAR(30) NOT NULL,
+        event_timestamp DATETIME2 NOT NULL,
+        shipping_limit_date DATETIME2 NOT NULL,
+        is_sla_breach BIT DEFAULT 0,
+        delay_hours FLOAT DEFAULT 0,
+        _processed_at DATETIME2 DEFAULT SYSDATETIME()
+    );
+    """
+    with engine.begin() as conn:
+        conn.execute(text(ddl_sql))
+    logger.info("Đã khởi tạo mới bảng gold.realtime_order_events chuẩn cấu trúc trên SQL Server.")
+
+
 def run_consumer():
     r = redis.Redis(host=REDIS_HOST, port=REDIS_PORT, decode_responses=True)
     r.ping()
     logger.info(f"Kết nối thành công tới Redis ({REDIS_HOST}:{REDIS_PORT})")
 
-    # Tạo Consumer Group (bỏ qua nếu đã tồn tại)
+    # Khởi tạo kết nối SQL Server và tái tạo bảng đích chuẩn cột
+    engine = get_sql_server_engine()
+    ensure_realtime_table(engine)
+
+    # Reset stream cũ và tạo mới Consumer Group khi khởi động Consumer
+    r.delete(STREAM_KEY)
     try:
         r.xgroup_create(name=STREAM_KEY, groupname=GROUP_NAME, id="0", mkstream=True)
         logger.info(f"Đã khởi tạo Consumer Group '{GROUP_NAME}' trên stream '{STREAM_KEY}'")
@@ -75,6 +106,9 @@ def run_consumer():
                     event_dt = parse_ts(data["event_timestamp"])
                     limit_dt = parse_ts(data["shipping_limit_date"])
 
+                    is_breach = 0
+                    delay_val = 0.0
+
                     # 1. Xử lý sự kiện đơn mới tiếp nhận -> Đếm theo giờ
                     if event_type == "ORDER_CREATED":
                         hour_bucket = event_dt.strftime("%Y-%m-%d %H:00")
@@ -99,11 +133,12 @@ def run_consumer():
                     # 3. Xử lý sự kiện bàn giao vận chuyển -> Kiểm tra trễ hạn đóng gói
                     elif event_type == "ORDER_SHIPPED":
                         if event_dt > limit_dt:
-                            delay_hours = round((event_dt - limit_dt).total_seconds() / 3600, 1)
+                            delay_val = round((event_dt - limit_dt).total_seconds() / 3600, 1)
+                            is_breach = 1
                             sla_breach_orders.add(order_id)
                             logger.warning(
                                 f"[SLA BREACH - SHIPPED LATE] Đơn {order_id[:10]}... bàn giao vận chuyển lúc {event_dt} "
-                                f"(Quá hạn chót {limit_dt} tới {delay_hours} giờ!)"
+                                f"(Quá hạn chót {limit_dt} tới {delay_val} giờ!)"
                             )
                         else:
                             logger.info(
@@ -121,6 +156,35 @@ def run_consumer():
                                 f"[SLA ALERT - STUCK IN PACKING] Đơn {pending_id[:10]}... đang kẹt tại kho! "
                                 f"Hạn chót: {info['limit_dt']} | Mốc sự kiện hiện tại: {event_dt} (Trễ {stuck_hours} giờ)"
                             )
+                            # Cập nhật trạng thái cảnh báo SLA cho đơn đang kẹt ngay trong SQL Server
+                            with engine.begin() as conn:
+                                conn.execute(
+                                    text("""
+                                        UPDATE gold.realtime_order_events
+                                        SET is_sla_breach = 1, delay_hours = :delay
+                                        WHERE order_id = :oid
+                                    """),
+                                    {"delay": stuck_hours, "oid": pending_id},
+                                )
+
+                    # 5. Ghi sự kiện hiện tại vào SQL Server để Power BI truy vấn DirectQuery
+                    with engine.begin() as conn:
+                        conn.execute(
+                            text("""
+                                INSERT INTO gold.realtime_order_events 
+                                (order_id, customer_id, event_type, event_timestamp, shipping_limit_date, is_sla_breach, delay_hours)
+                                VALUES (:oid, :cid, :etype, :ets, :slimit, :breach, :delay)
+                            """),
+                            {
+                                "oid": order_id,
+                                "cid": data["customer_id"],
+                                "etype": event_type,
+                                "ets": event_dt,
+                                "slimit": limit_dt,
+                                "breach": is_breach,
+                                "delay": delay_val,
+                            },
+                        )
 
                     # Xác nhận đã xử lý xong message (ACK)
                     r.xack(STREAM_KEY, GROUP_NAME, msg_id)
